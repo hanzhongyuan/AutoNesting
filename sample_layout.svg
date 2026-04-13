@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="11740" height="2040" viewBox="0 0 11740 2040">
+<style>text{font-family:Arial,sans-serif;font-size:16px;}</style>
+<rect x="0" y="0" width="11740" height="2040" fill="#ffffff"/>
+<text x="20" y="16">Board: 11700 x 1920 mm, gap=15 mm</text>
+<rect x="20" y="30" width="11700.00" height="1920.00" fill="#f8f8f8" stroke="#222" stroke-width="2"/>
+<rect x="20.00" y="30.00" width="9558.00" height="360.00" fill="hsl(82,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="24.00" y="48.00">CAD00002</text>
+<rect x="20.00" y="405.00" width="9558.00" height="360.00" fill="hsl(83,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="24.00" y="423.00">CAD00003</text>
+<rect x="20.00" y="780.00" width="9558.00" height="120.00" fill="hsl(84,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="24.00" y="798.00">CAD00004</text>
+<rect x="20.00" y="915.00" width="3525.00" height="300.00" fill="hsl(85,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="24.00" y="933.00">CAD00005</text>
+<rect x="20.00" y="1230.00" width="3525.00" height="300.00" fill="hsl(86,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="24.00" y="1248.00">CAD00006</text>
+<rect x="20.00" y="1545.00" width="3525.00" height="300.00" fill="hsl(87,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="24.00" y="1563.00">CAD00007</text>
+<rect x="3560.00" y="915.00" width="3525.00" height="300.00" fill="hsl(88,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="3564.00" y="933.00">CAD00008</text>
+<rect x="7100.00" y="915.00" width="3720.00" height="245.00" fill="hsl(89,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="7104.00" y="933.00">CAD00009</text>
+<rect x="7100.00" y="1175.00" width="3720.00" height="245.00" fill="hsl(98,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="7104.00" y="1193.00">CAD0000B</text>
+<rect x="9593.00" y="30.00" width="2033.00" height="300.00" fill="hsl(97,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="9597.00" y="48.00">CAD0000A</text>
+<rect x="9593.00" y="345.00" width="2033.00" height="300.00" fill="hsl(100,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="9597.00" y="363.00">CAD0000D</text>
+<rect x="9593.00" y="660.00" width="2072.00" height="200.00" fill="hsl(99,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="9597.00" y="678.00">CAD0000C</text>
+<rect x="9593.00" y="875.00" width="2072.00" height="200.00" fill="hsl(101,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="9597.00" y="893.00">CAD0000E</text>
+<rect x="9593.00" y="1090.00" width="2072.00" height="200.00" fill="hsl(102,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="9597.00" y="1108.00">CAD0000F</text>
+<rect x="3560.00" y="1230.00" width="2072.00" height="200.00" fill="hsl(81,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="3564.00" y="1248.00">CAD00010</text>
+<rect x="3560.00" y="1445.00" width="2072.00" height="200.00" fill="hsl(82,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="3564.00" y="1463.00">CAD00011</text>
+<rect x="3560.00" y="1660.00" width="2072.00" height="200.00" fill="hsl(83,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="3564.00" y="1678.00">CAD00012</text>
+<rect x="5647.00" y="1230.00" width="1314.00" height="300.00" fill="hsl(84,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="5651.00" y="1248.00">CAD00013</text>
+<rect x="5647.00" y="1545.00" width="1314.00" height="300.00" fill="hsl(85,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="5651.00" y="1563.00">CAD00014</text>
+<rect x="6976.00" y="1230.00" width="1314.00" height="300.00" fill="hsl(100,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="6980.00" y="1248.00">CAD0001C</text>
+<rect x="6976.00" y="1545.00" width="1314.00" height="300.00" fill="hsl(101,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="6980.00" y="1563.00">CAD0001D</text>
+<rect x="8305.00" y="1230.00" width="1314.00" height="300.00" fill="hsl(102,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="8309.00" y="1248.00">CAD0001E</text>
+<rect x="9634.00" y="1230.00" width="391.00" height="610.00" fill="hsl(86,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="9638.00" y="1248.00">CAD00015</text>
+<rect x="10040.00" y="1230.00" width="391.00" height="610.00" fill="hsl(87,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="10044.00" y="1248.00">CAD00016</text>
+<rect x="10446.00" y="1230.00" width="300.00" height="540.00" fill="hsl(103,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="10450.00" y="1248.00">CAD0001F</text>
+<rect x="10761.00" y="1230.00" width="180.00" height="275.00" fill="hsl(82,75%,70%)" stroke="#333" stroke-width="1"/>
+<text x="10765.00" y="1248.00">CAD00020</text>
+<rect x="10761.00" y="1520.00" width="70.00" height="120.00" fill="hsl(88,75%,70%)" stroke="#333" stroke-width="1"/>
+<rect x="10846.00" y="1520.00" width="70.00" height="120.00" fill="hsl(89,75%,70%)" stroke="#333" stroke-width="1"/>
+<rect x="10931.00" y="1520.00" width="70.00" height="120.00" fill="hsl(90,75%,70%)" stroke="#333" stroke-width="1"/>
+<rect x="20.00" y="1860.00" width="120.00" height="70.00" fill="hsl(98,75%,70%)" stroke="#333" stroke-width="1"/>
+</svg>
